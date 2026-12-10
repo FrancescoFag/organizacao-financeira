@@ -1,4 +1,3 @@
-
 package com.organizacaofinanceiro.controller;
 
 import com.organizacaofinanceiro.model.Categoria;
@@ -8,7 +7,7 @@ import org.springframework.http.ResponseEntity;
 import java.util.List;
 
 @RestController
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = "http://localhost:5173", allowCredentials = "true")
 @RequestMapping("/categorias")
 public class CategoriaController {
 
