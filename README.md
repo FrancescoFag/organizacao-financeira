@@ -401,3 +401,17 @@ Back-end desenvolvido por Francesco Fagundes como parte do projeto interdiscipli
 ## Status
 
 Back-end implementado e testado localmente. Integração com o Front-end e alinhamento final do banco de dados pendentes.
+## Variáveis de ambiente
+
+- DB_URL: endereço do banco PostgreSQL.
+- DB_USER: usuário do PostgreSQL.
+- DB_PASSWORD: senha do PostgreSQL (obrigatória).
+
+## Integração com o Front-end
+
+- API disponível na porta 8080.
+- Front-end autorizado na porta 5173 (localhost).
+- Autenticação por sessão e proteção CSRF.
+- Serviços JavaScript preparados.
+- Pré-integração validada pelo navegador.
+- Integração definitiva pendente.
